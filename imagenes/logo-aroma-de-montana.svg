@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-labelledby="titulo-logo">
+    <title id="titulo-logo">Logotipo de Aroma de Montaña</title>
+    <circle cx="50" cy="50" r="48" fill="#f4ede4" stroke="#4b2e1e" stroke-width="3"/>
+    <polygon points="14,62 38,26 52,46 62,34 86,62" fill="#5b7553"/>
+    <polygon points="34,32 38,26 42,32" fill="#ffffff"/>
+    <path d="M30 62 h40 v6 a14 14 0 0 1 -14 14 h-12 a14 14 0 0 1 -14 -14 z" fill="#4b2e1e"/>
+    <path d="M70 65 a6 6 0 0 1 0 12" fill="none" stroke="#4b2e1e" stroke-width="3"/>
+    <path d="M42 56 q-3 -5 0 -10 M50 56 q-3 -5 0 -10 M58 56 q-3 -5 0 -10" fill="none" stroke="#8a5a3b" stroke-width="2"/>
+</svg>

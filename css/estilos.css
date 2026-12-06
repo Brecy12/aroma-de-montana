@@ -1,0 +1,168 @@
+/* ---------- Estilos generales ---------- */
+html {
+    scroll-behavior: smooth; /* desplazamiento suave */
+}
+
+body {
+    font-family: "Nunito", Arial, sans-serif; /* fuente personalizada */
+    background-color: #f4ede4;
+    color: #2b1a11;
+}
+
+h1, h2, h3 {
+    font-family: "Playfair Display", Georgia, serif; /* fuente personalizada */
+    color: #4b2e1e;
+}
+
+/* ---------- Menú ---------- */
+.menu {
+    background-color: #4b2e1e;
+}
+
+.menu .navbar-brand {
+    font-family: "Playfair Display", Georgia, serif;
+    color: #f4ede4;
+}
+
+.menu .nav-link {
+    color: #f4ede4;
+    transition: color 0.3s; /* cambio suave de color */
+}
+
+.menu .nav-link:hover {
+    color: #e0a458;
+}
+
+/* Página actual */
+.menu .nav-link.active {
+    color: #e0a458;
+    font-weight: bold;
+}
+
+/* ---------- Portada ---------- */
+.portada {
+    background-color: #4b2e1e;
+    color: #f4ede4;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.portada h1 {
+    color: #ffffff;
+}
+
+/* ---------- Botón ---------- */
+.boton {
+    background-color: #5b7553;
+    color: #ffffff;
+    border-radius: 30px;
+    padding: 10px 25px;
+    transition: background-color 0.3s, transform 0.3s; /* cambio suave de color y posición */
+}
+
+.boton:hover {
+    background-color: #8a5a3b;
+    color: #ffffff;
+    transform: translateY(-4px); /* sube un poco */
+}
+
+/* ---------- Tarjetas ---------- */
+.tarjeta {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px); /* la tarjeta se eleva */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.tarjeta img {
+    height: 250px;
+    object-fit: cover; /* recorta la foto sin deformarla */
+}
+
+.precio {
+    display: inline-block;
+    background-color: #4b2e1e;
+    color: #ffffff;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+/* ---------- Pie de página ---------- */
+.pie {
+    background-color: #4b2e1e;
+    color: #f4ede4;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.pie a {
+    color: #f4ede4;
+    transition: color 0.3s;
+}
+
+.pie a:hover {
+    color: #e0a458;
+}
+
+
+/* =============================================
+   LAS 5 ANIMACIONES CSS
+   ============================================= */
+
+/* ANIMACIÓN 1: aparecer (el título aparece poco a poco desde abajo) */
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.animar-aparecer {
+    animation: aparecer 1s;
+}
+
+/* ANIMACIÓN 2: flotar (el logo de la portada sube y baja) */
+@keyframes flotar {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
+
+.animar-flotar {
+    animation: flotar 3s infinite;
+}
+
+/* ANIMACIÓN 3: latido (el botón principal crece y vuelve a su tamaño) */
+@keyframes latido {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+.animar-latido {
+    animation: latido 2s infinite;
+}
+
+/* ANIMACIÓN 4: girar (el logo del menú da una vuelta al pasar el mouse) */
+@keyframes girar {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+.navbar-brand:hover img {
+    animation: girar 1s;
+}
+
+/* ANIMACIÓN 5: balanceo (el precio se mueve al pasar el mouse por la tarjeta) */
+@keyframes balanceo {
+    0%   { transform: rotate(0deg); }
+    25%  { transform: rotate(-10deg); }
+    75%  { transform: rotate(10deg); }
+    100% { transform: rotate(0deg); }
+}
+
+.tarjeta:hover .precio {
+    animation: balanceo 0.6s;
+}
